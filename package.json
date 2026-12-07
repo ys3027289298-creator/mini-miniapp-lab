@@ -1,0 +1,10 @@
+{
+  "name": "mini-miniapp-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "小程序端通用能力自检模块",
+  "scripts": {
+    "test": "node --test"
+  }
+}
